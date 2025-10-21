@@ -1,0 +1,42 @@
+body{
+    position: relative;
+}
+
+
+.mymain{
+    display: flex;
+    width:80%;
+    height: 60%;
+    background-image: url(1.png);
+    background-size: cover;
+    flex-direction: column;
+    position:fixed;
+    top: 150px;
+    font-size: 30px;
+    color: rgb(252, 250, 250);
+    position: fixed;
+}
+button{
+    padding: 10px;
+    margin: 15px;
+    font-size: 30px;
+    position: fixed;
+    top: 250px;
+    left: 490px;
+    background-color: black;
+    border-radius: 5px;
+    box-shadow: inset 2px 2px 7px whitesmoke;
+    color: whitesmoke;
+
+}
+.mymain>h1{
+    position: fixed;
+    top: 150px;
+    left: 450px;
+}
+button:hover{
+    color: black;
+    background-color: whitesmoke;
+    cursor: pointer;
+}
+

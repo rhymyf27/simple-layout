@@ -1,0 +1,21 @@
+body{
+    position: relative;
+}
+
+
+.mytaskbar{
+    display: flex;
+    width:20%;
+    height: 60%;
+    background-color: rgb(69, 7, 108);
+    flex-direction: column;
+    position:fixed;
+    top: 150px;
+    right:0px ;
+    color: azure;
+}
+.mytaskbar>p{
+    font-size: 40px;
+    position: fixed;
+    top: 120px;
+}

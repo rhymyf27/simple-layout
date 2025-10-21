@@ -1,0 +1,16 @@
+body{
+    position: relative;
+}
+
+
+.myheader{
+    display: flex;
+    width:100%;
+    height: 15%;
+    background-color: rgb(130, 205, 251);
+    flex-direction: column;
+    position:fixed;
+    top: 1px;
+    font-size: 30px;
+    color: azure;
+}
